@@ -1,0 +1,8 @@
+streamlit
+requests
+fastapi
+uvicorn
+httpx
+pydantic
+python-dotenv
+anthropic
